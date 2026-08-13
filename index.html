@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreshCart</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+
+
+    <header>
+
+        <div class="offerbar">
+            <p>Get 20% off on your first order!</p>
+        </div>
+
+        <nav class="navbar">
+            <img src="images/freshcart-logo.svg" alt="FreshCart Logo" class="logo">
+
+
+            <div class="searchbar">
+                <input type="text" placeholder="search for products,brands and more">
+            </div>
+
+            <div class="nav-right">
+                <div class="icon cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span id="cart-count">0</span>
+                </div>
+
+                <div class="icon wishlist-icon" id="wishlistIconBtn">
+                    <i class="fa-regular fa-heart"></i>
+                    <span id="wishlist-count">0</span>
+                </div>
+
+                <div class="icon" id="signupBtn" style="cursor:pointer;">
+                    <i class="fa-regular fa-user"></i>
+                </div>
+
+
+            </div>
+        </nav>
+
+        <nav class="menu">
+
+            <button class="department-btn">
+                All Departments
+            </button>
+            <a href="#">Home
+                <i class="fa-solid fa-chevron-down"></i>
+            </a>
+            <a href="#">Shop
+                <i class="fa-solid fa-chevron-down"></i>
+            </a>
+            <a href="#">About
+                <i class="fa-solid fa-chevron-down"></i>
+            </a>
+            <a href="#">Contact
+                <i class="fa-solid fa-chevron-down"></i>
+            </a>
+        </nav>
+        <div class="signup-overlay" id="signupOverlay">
+
+            <div class="signup-popup">
+
+                <span class="close" id="closeSignup">&times;</span>
+
+                <h2>Sign Up</h2>
+
+                <input type="text" placeholder="Enter Your Name">
+                <input type="email" placeholder="Enter Email Address">
+                <input type="password" placeholder="Enter Password">
+                <p class="terms">
+                    By Signup, you agree to our
+                    <a href="#">Terms of Service</a> &
+                    <a href="#">Privacy Policy</a>
+                </p>
+
+                <button type="submit">Sign Up</button>
+
+                </form>
+
+                <p class="login-link">
+                    Already have an account?
+                    <a href="#">Sign In</a>
+                </p>
+
+            </div>
+
+        </div>
+
+        </div>
+
+    </header>
+
+
+
+    <main>
+        <section class="hero">
+            <div class="slider-container">
+                <div class="slider" id="imageSlider">
+                    <img src="images/banner.jpg" alt="Banner 1">
+                    <img src="images/banner-2.jpg" alt="Banner 2">
+                    <img src="images/banner-3.jpg" alt="Banner 3">
+                    <img src="images/banner.jpg" alt="Banner 1 Clone">
+                </div>
+            </div>
+
+            <div class="hero-left">
+
+                <span class="offer-tag">🥬 100% Fresh Grocery</span>
+                <h2>Fresh Groceries Delivered To Your Doorstep</h2>
+
+                <p>
+                    Shop fresh fruits, vegetables, dairy products,
+                    snacks and daily essentials at the best prices.
+                </p>
+
+                <button class="shop-btn">Shop Now</button>
+            </div>
+
+        </section>
+
+
+        <section class="featured">
+            <div class="featured-header">
+                <h2>Featured Categories</h2>
+            </div>
+        </section>
+
+        <div class="featured-Categories">
+            <div class="category">
+                <img src="images\tea-coffee-drinks.jpg" alt="Tea, Coffee & Drinks">
+                <h3>Tea, Coffee</h3>
+            </div>
+
+            <div class="category">
+                <img src="images\snack.jpg" alt="snacks">
+                <h3>Snacks</h3>
+            </div>
+
+            <div class="category">
+                <img src="images\instant-food.jpg" alt="instant-food">
+                <h3>Instant Food</h3>
+            </div>
+
+            <div class="category">
+                <img src="images\bakery-biscuits.jpg" alt="Bakery & Biscuits">
+                <h3>Bakery & Biscuits</h3>
+            </div>
+
+            <div class="category">
+                <img src="images\cleaning-essentials.jpg" alt="Cleaning Essentials">
+                <h3>Cleaning Essentials</h3>
+            </div>
+
+            <div class="category">
+                <img src="images\baby-care.jpg" alt="Baby Care">
+                <h3>Baby Care</h3>
+            </div>
+        </div>
+
+        <section class="offer-section">
+
+            <div class="offer-card">
+                <div class="offer-content">
+                    <h2>Fruits & Vegetables</h2>
+                    <p>Get Upto 30% Off</p>
+                    <button>Shop Now</button>
+                </div>
+            </div>
+
+            <div class="offer-card offer-card2">
+                <div class="offer-content">
+                    <h2>Freshly Baked Buns</h2>
+                    <p>Get Upto 25% Off</p>
+                    <button>Shop Now</button>
+                </div>
+            </div>
+        </section>
+        <!-- ================= POPULAR PRODUCTS ================= -->
+
+        <section class="products-section">
+
+            <h2>Popular Products</h2>
+
+            <div class="products-grid">
+
+                <!-- PRODUCT 1 -->
+                <div class="product-card">
+
+                    <span class="badge sale">Sale</span>
+                    <button class="heart-btn" aria-label="Add to Wishlist"><i class="fa-regular fa-heart"></i></button>
+
+                    <div class="product-image">
+                        <img src="images/product-img-1.jpg" alt="Haldiram's Sev">
+                    </div>
+
+                    <div class="product-info">
+
+                        <p class="product-category">Snack & Munchies</p>
+
+                        <h3>Haldiram's Sev Bhujia</h3>
+
+                        <div class="rating">
+                            <span class="stars">★★★★★</span>
+                            <span>4.5 (149)</span>
+                        </div>
+
+                        <div class="bottom-row">
+                            <div class="price">
+                                $18 <del>$24</del>
+                            </div>
+
+                            <button class="add-btn" onclick="addToCart('Haldiram\'s Sev Bhujia')">
+                                + Add
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <!-- PRODUCT 2 -->
+                <div class="product-card">
+
+                    <span class="badge discount">14%</span>
+                    <button class="heart-btn" aria-label="Add to Wishlist"><i class="fa-regular fa-heart"></i></button>
+
+                    <div class="product-image">
+                        <img src="images/product-img-2.jpg" alt="NutriChoice Digestive">
+                    </div>
+
+                    <div class="product-info">
+
+                        <p class="product-category">Bakery & Biscuits</p>
+
+                        <h3>NutriChoice Digestive</h3>
+
+                        <div class="rating">
+                            <span class="stars">★★★★★</span>
+                            <span>4.5 (25)</span>
+                        </div>
+
+                        <div class="bottom-row">
+                            <div class="price">$24</div>
+
+                            <button class="add-btn" onclick="addToCart('NutriChoice Digestive')">
+                                + Add
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <!-- PRODUCT 3 -->
+                <div class="product-card">
+
+                    <button class="heart-btn" aria-label="Add to Wishlist"><i class="fa-regular fa-heart"></i></button>
+
+                    <div class="product-image">
+                        <img src="images/product-img-3.jpg" alt="Cadbury 5 Star Chocolate">
+                    </div>
+
+                    <div class="product-info">
+
+                        <p class="product-category">Bakery & Biscuits</p>
+
+                        <h3>Cadbury 5 Star Chocolate</h3>
+
+                        <div class="rating">
+                            <span class="stars">★★★★★</span>
+                            <span>5 (469)</span>
+                        </div>
+
+                        <div class="bottom-row">
+                            <div class="price">
+                                $32 <del>$35</del>
+                            </div>
+
+                            <button class="add-btn" onclick="addToCart('Cadbury 5 Star Chocolate')">
+                                + Add
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <!-- PRODUCT 4 -->
+                <div class="product-card">
+
+                    <span class="badge hot">Hot</span>
+                    <button class="heart-btn" aria-label="Add to Wishlist"><i class="fa-regular fa-heart"></i></button>
+
+                    <div class="product-image">
+                        <img src="images/product-img-4.jpg" alt="Onion Flavour Potato">
+                    </div>
+
+                    <div class="product-info">
+
+                        <p class="product-category">Snack & Munchies</p>
+
+                        <h3>Onion Flavour Potato</h3>
+
+                        <div class="rating">
+                            <span class="stars">★★★★☆</span>
+                            <span>3.5 (456)</span>
+                        </div>
+
+                        <div class="bottom-row">
+                            <div class="price">
+                                $3 <del>$5</del>
+                            </div>
+
+                            <button class="add-btn" onclick="addToCart('Onion Flavour Potato')">
+                                + Add
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <!-- PRODUCT 5 -->
+                <div class="product-card">
+
+                    <button class="heart-btn" aria-label="Add to Wishlist"><i class="fa-regular fa-heart"></i></button>
+
+                    <div class="product-image">
+                        <img src="images/product-img-5.jpg" alt="Salted Instant Popcorn">
+                    </div>
+
+                    <div class="product-info">
+
+                        <p class="product-category">Instant Food</p>
+
+                        <h3>Salted Instant Popcorn</h3>
+
+                        <div class="rating">
+                            <span class="stars">★★★★★</span>
+                            <span>4.5 (39)</span>
+                        </div>
+
+                        <div class="bottom-row">
+                            <div class="price">
+                                $13 <del>$18</del>
+                            </div>
+
+                            <button class="add-btn" onclick="addToCart('Salted Instant Popcorn')">
+                                + Add
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <!-- PRODUCT 6 -->
+                <div class="product-card">
+
+                    <span class="badge sale">Sale</span>
+                    <button class="heart-btn" aria-label="Add to Wishlist"><i class="fa-regular fa-heart"></i></button>
+
+                    <div class="product-image">
+                        <img src="images/product-img-6.jpg" alt="Blueberry Greek Yogurt">
+                    </div>
+
+                    <div class="product-info">
+
+                        <p class="product-category">Dairy, Bread & Eggs</p>
+
+                        <h3>Blueberry Greek Yogurt</h3>
+
+                        <div class="rating">
+                            <span class="stars">★★★★★</span>
+                            <span>4.5 (189)</span>
+                        </div>
+
+                        <div class="bottom-row">
+                            <div class="price">
+                                $18 <del>$24</del>
+                            </div>
+
+                            <button class="add-btn" onclick="addToCart('Blueberry Greek Yogurt')">
+                                + Add
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <!-- PRODUCT 7 -->
+                <div class="product-card">
+
+                    <button class="heart-btn" aria-label="Add to Wishlist"><i class="fa-regular fa-heart"></i></button>
+
+                    <div class="product-image">
+                        <img src="images/product-img-7.jpg" alt="Britannia Cheese Slices">
+                    </div>
+
+                    <div class="product-info">
+
+                        <p class="product-category">Dairy, Bread & Eggs</p>
+
+                        <h3>Britannia Cheese Slices</h3>
+
+                        <div class="rating">
+                            <span class="stars">★★★★★</span>
+                            <span>5 (345)</span>
+                        </div>
+
+                        <div class="bottom-row">
+                            <div class="price">$24</div>
+
+                            <button class="add-btn" onclick="addToCart('Britannia Cheese Slices')">
+                                + Add
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <!-- PRODUCT 8 -->
+                <div class="product-card">
+
+                    <button class="heart-btn" aria-label="Add to Wishlist"><i class="fa-regular fa-heart"></i></button>
+
+                    <div class="product-image">
+                        <img src="images/product-img-8.jpg" alt="Kellogg's Original Cereals">
+                    </div>
+
+                    <div class="product-info">
+
+                        <p class="product-category">Instant Food</p>
+
+                        <h3>Kellogg's Original Cereals</h3>
+
+                        <div class="rating">
+                            <span class="stars">★★★★★</span>
+                            <span>4 (90)</span>
+                        </div>
+
+                        <div class="bottom-row">
+                            <div class="price">
+                                $32 <del>$35</del>
+                            </div>
+
+                            <button class="add-btn" onclick="addToCart('Kellogg\'s Original Cereals')">
+                                + Add
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <!-- PRODUCT 9 -->
+                <div class="product-card">
+
+                    <button class="heart-btn" aria-label="Add to Wishlist"><i class="fa-regular fa-heart"></i></button>
+
+                    <div class="product-image">
+                        <img src="images/product-img-9.jpg" alt="Slurrp Millet Chocolate">
+                    </div>
+
+                    <div class="product-info">
+
+                        <p class="product-category">Snack & Munchies</p>
+
+                        <h3>Slurrp Millet Chocolate</h3>
+
+                        <div class="rating">
+                            <span class="stars">★★★★★</span>
+                            <span>4.5 (67)</span>
+                        </div>
+
+                        <div class="bottom-row">
+                            <div class="price">
+                                $3 <del>$5</del>
+                            </div>
+
+                            <button class="add-btn" onclick="addToCart('Slurrp Millet Chocolate')">
+                                + Add
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <!-- PRODUCT 10 -->
+                <div class="product-card">
+
+                    <button class="heart-btn" aria-label="Add to Wishlist"><i class="fa-regular fa-heart"></i></button>
+
+                    <div class="product-image">
+                        <img src="images/product-img-10.jpg" alt="Amul Butter">
+                    </div>
+
+                    <div class="product-info">
+
+                        <p class="product-category">Dairy, Bread & Eggs</p>
+
+                        <h3>Amul Butter - 500 g</h3>
+
+                        <div class="rating">
+                            <span class="stars">★★★★☆</span>
+                            <span>3.5 (89)</span>
+                        </div>
+
+                        <div class="bottom-row">
+                            <div class="price">
+                                $13 <del>$18</del>
+                            </div>
+
+                            <button class="add-btn" onclick="addToCart('Amul Butter - 500 g')">
+                                + Add
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div> <!-- products-grid -->
+        </section>
+
+
+
+        <section class="features-section">
+            <h3 class="daily-best-title">Daily best sellers</h3>
+
+            <div class="features-row">
+                <div class="feature-box">
+                    <div class="feature-icon">
+                        <img src="icons/clock.svg" alt="Grocery delivery">
+                    </div>
+
+                    <h3>10 minute grocery now</h3>
+
+                    <p>
+                        Get your order delivered to your doorstep at the earliest
+                        from FreshCart pickup stores near you.
+                    </p>
+                </div>
+
+                <div class="feature-box">
+                    <div class="feature-icon">
+                        <img src="icons/gift.svg" alt="Best prices">
+                    </div>
+
+                    <h3>Best Prices & Offers</h3>
+
+                    <p>
+                        Cheaper prices than your local supermarket, great cashback
+                        offers to top it off. Get best pricess & offers.
+                    </p>
+                </div>
+
+                <div class="feature-box">
+                    <div class="feature-icon">
+                        <img src="icons/package.svg" alt="Wide assortment">
+                    </div>
+
+                    <h3>Wide Assortment</h3>
+
+                    <p>
+                        Choose from 5000+ products across food, personal care,
+                        household, bakery, veg and non-veg & other categories.
+                    </p>
+                </div>
+
+                <div class="feature-box">
+                    <div class="feature-icon">
+                        <img src="icons/refresh-cw.svg" alt="Easy returns">
+                    </div>
+
+                    <h3>Easy Returns</h3>
+
+                    <p>
+                        Not satisfied with a product? Return it at the doorstep &
+                        get a refund within hours. No questions asked
+                        <span>policy</span>.
+                    </p>
+                </div>
+            </div>
+
+
+
+        </section> <!-- products-section -->
+        <footer class="footer">
+
+            <div class="footer-container">
+
+                <!-- Categories -->
+                <div class="footer-column categories-column">
+                    <h3>Categories</h3>
+
+                    <div class="category-links">
+                        <div>
+                            <a href="#">Vegetables & Fruits</a>
+                            <a href="#">Breakfast & instant food</a>
+                            <a href="#">Bakery & Biscuits</a>
+                            <a href="#">Atta, rice & dal</a>
+                            <a href="#">Sauces & spreads</a>
+                            <a href="#">Organic & gourmet</a>
+                            <a href="#">Baby care</a>
+                            <a href="#">Cleaning essentials</a>
+                            <a href="#">Personal care</a>
+                        </div>
+
+                        <div>
+                            <a href="#">Dairy, bread & eggs</a>
+                            <a href="#">Cold drinks & juices</a>
+                            <a href="#">Tea, coffee & drinks</a>
+                            <a href="#">Masala, oil & more</a>
+                            <a href="#">Chicken, meat & fish</a>
+                            <a href="#">Paan corner</a>
+                            <a href="#">Pharma & wellness</a>
+                            <a href="#">Home & office</a>
+                            <a href="#">Pet care</a>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Get to know us -->
+                <div class="footer-column">
+                    <h3>Get to know us</h3>
+
+                    <a href="#">Company</a>
+                    <a href="#">About</a>
+                    <a href="#">Blog</a>
+                    <a href="#">Help Center</a>
+                    <a href="#">Our Value</a>
+                </div>
+
+
+                <!-- Consumers -->
+                <div class="footer-column">
+                    <h3>For Consumers</h3>
+
+                    <a href="#">Payments</a>
+                    <a href="#">Shipping</a>
+                    <a href="#">Product Returns</a>
+                    <a href="#">FAQ</a>
+                    <a href="#">Shop Checkout</a>
+                </div>
+
+
+                <!-- Shopper -->
+                <div class="footer-column">
+                    <h3>Become a Shopper</h3>
+
+                    <a href="#">Shopper Opportunities</a>
+                    <a href="#">Become a Shopper</a>
+                    <a href="#">Earnings</a>
+                    <a href="#">Ideas & Guides</a>
+                    <a href="#">New Retailers</a>
+                </div>
+
+
+                <!-- Freshcart -->
+                <div class="footer-column">
+                    <h3>Freshcart programs</h3>
+
+                    <a href="#">Freshcart programs</a>
+                    <a href="#">Gift Cards</a>
+                    <a href="#">Promos & Coupons</a>
+                    <a href="#">Freshcart Ads</a>
+                    <a href="#">Careers</a>
+                </div>
+
+            </div>
+
+
+            <!-- Payment + Apps -->
+            <div class="footer-middle">
+
+                <div class="payment">
+                    <strong>Payment Partners</strong>
+
+                    <img src="icons/amazonpay.svg" alt="Amazon Pay">
+                    <img src="icons/americanexpress.svg" alt="American Express">
+                    <img src="icons/mastercard.svg" alt="Mastercard">
+                    <img src="icons/paypal.svg" alt="PayPal">
+                    <img src="icons/visa.svg" alt="Visa">
+                </div>
+
+
+                <div class="apps">
+                    <span>Get deliveries with FreshCart</span>
+
+                    <img src="icons/googleplay-btn.svg" alt="Google Play">
+                    <img src="icons/appstore-btn.svg" alt="App Store">
+                </div>
+
+            </div>
+
+
+            <!-- Bottom -->
+            <div class="footer-bottom">
+
+                <p>
+                    © 2022 - 2026 FreshCart Ecommerce HTML Template.
+                    All rights reserved.
+                    Powered by <span>Codescandy.</span>
+                </p>
+
+                <div class="social">
+                    <span>Follow us on</span>
+
+                    <img src="icons/facebook.svg" alt="">
+                    <img src="icons/twitter.svg" alt="">
+                    <img src="icons/instagram.svg" alt="">
+                </div>
+
+            </div>
+
+        </footer>
+
+        <!-- Wishlist Drawer -->
+        <div class="cart-sidebar wishlist-sidebar" id="wishlistSidebar">
+
+            <div class="cart-header">
+                <div>
+                    <h2>My Wishlist</h2>
+                    <div class="location-text"><span id="wishlist-item-count">0</span> items saved</div>
+                </div>
+                <span id="closeWishlist">&times;</span>
+            </div>
+
+            <!-- Dynamic Wishlist Items -->
+            <div class="cart-body" id="wishlistItems">
+                <div class="empty-cart-msg">
+                    <i class="fa-regular fa-heart" style="font-size:32px;color:#ccc;"></i>
+                    <p>Your wishlist is empty. Click the ♡ heart on any product!</p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Cart Drawer -->
+        <div class="cart-sidebar" id="cartSidebar">
+
+            <div class="cart-header">
+                <div>
+                    <h2>Shop Cart</h2>
+                    <div class="location-text">Location in 382480</div>
+                </div>
+                <span id="closeCart">&times;</span>
+            </div>
+
+            <div class="delivery-box needs-more" id="deliveryMsg">
+                <i class="fa-solid fa-truck"></i>
+                <span>Add <b>$10.00</b> more to get <b>FREE delivery.</b></span>
+            </div>
+
+            <!-- Dynamic Cart Items -->
+            <div class="cart-body" id="cartItems">
+                <div class="empty-cart-msg">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    Your cart is empty. Start shopping!
+                </div>
+            </div>
+
+            <div class="cart-footer">
+                <div class="subtotal-row">
+                    <span>Subtotal:</span>
+                    <span id="cartTotal">$0.00</span>
+                </div>
+                <div class="btn-group">
+                    <button type="button" class="continue-btn" id="continueShoppingBtn">Continue Shopping</button>
+                    <button class="update-btn" id="updateCartBtn">Update Cart</button>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Overlay -->
+        <div class="overlay" id="overlay"></div>
+
+        <!-- Toast Notification -->
+        <div class="cart-toast" id="cartToast">
+            <i class="fa-solid fa-circle-check"></i>
+            <span id="toastMsg">Cart Updated Successfully</span>
+        </div>
+
+        <script src="script.js"></script>
+</body>
+
+</html>
